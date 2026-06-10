@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proposta Comercial – Digital Brain × Builderz Events 26</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --black: #0A0A0A;
+    --white: #FFFFFF;
+    --off-white: #F5F5F0;
+    --gray-100: #EBEBEB;
+    --gray-200: #D0D0D0;
+    --gray-400: #888888;
+    --gray-600: #444444;
+    --gray-800: #1A1A1A;
+    --accent: #D4FF00;
+    --accent-dim: #B8E000;
+    --accent-bg: #F2FFB3;
+    --blue: #0057FF;
+    --blue-light: #E8EFFF;
+    --font-display: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+  }
+
+  html { font-size: 16px; }
+
+  body {
+    background: var(--off-white);
+    color: var(--black);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ─── COVER ─────────────────────────────────────────── */
+  .cover {
+    background: var(--black);
+    color: var(--white);
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    padding: 48px 64px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cover::before {
+    content: '';
+    position: absolute;
+    top: -120px; right: -120px;
+    width: 480px; height: 480px;
+    border-radius: 50%;
+    background: var(--accent);
+    opacity: 0.06;
+    pointer-events: none;
+  }
+
+  .cover::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; left: 40%;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    background: var(--blue);
+    opacity: 0.08;
+    pointer-events: none;
+  }
+
+  .cover-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    position: relative;
+    z-index: 1;
+  }
+
+  .cover-logo {
+    font-family: var(--font-display);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gray-400);
+  }
+
+  .cover-logo span {
+    color: var(--accent);
+  }
+
+  .cover-tag {
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gray-400);
+    border: 1px solid #333;
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
+
+  .cover-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+    padding: 60px 0;
+  }
+
+  .cover-eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .cover-eyebrow::before {
+    content: '';
+    display: block;
+    width: 24px;
+    height: 1px;
+    background: var(--accent);
+  }
+
+  .cover-headline {
+    font-family: var(--font-display);
+    font-size: clamp(40px, 6vw, 72px);
+    font-weight: 700;
+    line-height: 1.06;
+    letter-spacing: -0.02em;
+    margin-bottom: 32px;
+    max-width: 800px;
+  }
+
+  .cover-headline .hl {
+    color: var(--accent);
+  }
+
+  .cover-sub {
+    font-size: 16px;
+    color: var(--gray-400);
+    max-width: 520px;
+    line-height: 1.7;
+    margin-bottom: 48px;
+  }
+
+  .cover-stats {
+    display: flex;
+    gap: 48px;
+    flex-wrap: wrap;
+  }
+
+  .cover-stat-label {
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gray-400);
+    margin-bottom: 6px;
+  }
+
+  .cover-stat-value {
+    font-family: var(--font-display);
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--white);
+  }
+
+  .cover-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-top: 1px solid #222;
+    padding-top: 24px;
+    position: relative;
+    z-index: 1;
+    font-size: 12px;
+    color: var(--gray-400);
+  }
+
+  /* ─── MAIN WRAPPER ───────────────────────────────────── */
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 40px 80px;
+  }
+
+  /* ─── SECTION ────────────────────────────────────────── */
+  .section {
+    margin-top: 80px;
+  }
+
+  .section-eyebrow {
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gray-400);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .section-eyebrow::before {
+    content: '';
+    display: block;
+    width: 20px;
+    height: 1px;
+    background: var(--gray-200);
+  }
+
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    margin-bottom: 20px;
+    color: var(--black);
+  }
+
+  .section-lead {
+    font-size: 16px;
+    color: var(--gray-600);
+    max-width: 640px;
+    line-height: 1.75;
+    margin-bottom: 40px;
+  }
+
+  /* ─── DIVIDER ────────────────────────────────────────── */
+  .divider {
+    border: none;
+    border-top: 1px solid var(--gray-100);
+    margin: 64px 0;
+  }
+
+  /* ─── TOUR GRID ──────────────────────────────────────── */
+  .tour-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--gray-100);
+    border: 1px solid var(--gray-100);
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
+  .tour-card {
+    background: var(--white);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .tour-order {
+    font-family: var(--font-display);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gray-400);
+  }
+
+  .tour-city {
+    font-family: var(--font-display);
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--black);
+  }
+
+  .tour-state {
+    font-size: 12px;
+    color: var(--gray-400);
+  }
+
+  .tour-date {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--black);
+    background: var(--accent-bg);
+    border: 1px solid var(--accent-dim);
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-top: 4px;
+    width: fit-content;
+  }
+
+  .tour-period {
+    font-size: 11px;
+    color: var(--gray-400);
+    margin-top: 4px;
+  }
+
+  /* ─── META GRID (objetivo) ───────────────────────────── */
+  .meta-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 32px;
+  }
+
+  .meta-card {
+    background: var(--white);
+    border: 1px solid var(--gray-100);
+    border-radius: 12px;
+    padding: 20px;
+  }
+
+  .meta-label {
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gray-400);
+    margin-bottom: 8px;
+  }
+
+  .meta-value {
+    font-family: var(--font-display);
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--black);
+    line-height: 1.1;
+  }
+
+  .meta-value.accent {
+    color: #1A6E2E;
+  }
+
+  .meta-note {
+    font-size: 11px;
+    color: var(--gray-400);
+    margin-top: 4px;
+  }
+
+  /* ─── ESCOPO ─────────────────────────────────────────── */
+  .scope-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+    margin-top: 32px;
+  }
+
+  .scope-block {
+    background: var(--white);
+    border: 1px solid var(--gray-100);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  .scope-block-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--gray-100);
+  }
+
+  .scope-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    flex-shrink: 0;
+  }
+
+  .scope-icon.blue { background: var(--blue-light); color: var(--blue); }
+  .scope-icon.dark { background: #F0F0F0; color: #111; }
+  .scope-icon.green { background: #E8F5EC; color: #1A6E2E; }
+
+  .scope-block-title {
+    font-family: var(--font-display);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--black);
+  }
+
+  .scope-list {
+    list-style: none;
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .scope-list li {
+    font-size: 13px;
+    color: var(--gray-600);
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    line-height: 1.4;
+  }
+
+  .scope-list li::before {
+    content: '→';
+    color: var(--gray-400);
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  /* ─── FASES ──────────────────────────────────────────── */
+  .phases {
+    margin-top: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .phase-row {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 24px;
+    align-items: start;
+  }
+
+  .phase-num {
+    background: var(--black);
+    color: var(--accent);
+    font-family: var(--font-display);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 10px 14px;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 2px;
+  }
+
+  .phase-content {
+    background: var(--white);
+    border: 1px solid var(--gray-100);
+    border-radius: 12px;
+    padding: 20px 24px;
+  }
+
+  .phase-title {
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--black);
+    margin-bottom: 8px;
+  }
+
+  .phase-desc {
+    font-size: 13px;
+    color: var(--gray-600);
+    line-height: 1.6;
+    margin-bottom: 12px;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .tag {
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--gray-100);
+    color: var(--gray-600);
+  }
+
+  /* ─── INVESTIMENTO ───────────────────────────────────── */
+  .invest-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 32px;
+  }
+
+  .invest-card {
+    background: var(--white);
+    border: 1px solid var(--gray-100);
+    border-radius: 16px;
+    padding: 28px;
+  }
+
+  .invest-card.featured {
+    background: var(--black);
+    border-color: var(--black);
+  }
+
+  .invest-badge {
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--black);
+    display: inline-block;
+    margin-bottom: 16px;
+  }
+
+  .invest-badge.ghost {
+    background: #222;
+    color: var(--gray-400);
+  }
+
+  .invest-title {
+    font-family: var(--font-display);
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+
+  .invest-card.featured .invest-title { color: var(--white); }
+  .invest-card:not(.featured) .invest-title { color: var(--black); }
+
+  .invest-subtitle {
+    font-size: 13px;
+    color: var(--gray-400);
+    margin-bottom: 24px;
+    line-height: 1.5;
+  }
+
+  .invest-price {
+    font-family: var(--font-display);
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .invest-card.featured .invest-price { color: var(--accent); }
+  .invest-card:not(.featured) .invest-price { color: var(--black); }
+
+  .invest-period {
+    font-size: 12px;
+    color: var(--gray-400);
+    margin-bottom: 20px;
+  }
+
+  .invest-items {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .invest-items li {
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .invest-card.featured .invest-items li { color: #CCC; }
+  .invest-card:not(.featured) .invest-items li { color: var(--gray-600); }
+
+  .invest-items li::before {
+    content: '✓';
+    font-size: 11px;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .invest-card.featured .invest-items li::before { color: var(--accent); }
+  .invest-card:not(.featured) .invest-items li::before { color: #1A6E2E; }
+
+  /* ─── TOTALIZADOR ────────────────────────────────────── */
+  .total-box {
+    background: var(--black);
+    color: var(--white);
+    border-radius: 20px;
+    padding: 40px 48px;
+    margin-top: 24px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 32px;
+    align-items: center;
+  }
+
+  .total-breakdown {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .total-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    padding: 10px 0;
+    border-bottom: 1px solid #222;
+  }
+
+  .total-line:last-of-type { border-bottom: none; }
+
+  .total-line .tl-label { color: var(--gray-400); }
+  .total-line .tl-val { font-weight: 600; color: var(--white); }
+
+  .total-cta {
+    text-align: right;
+  }
+
+  .total-label {
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gray-400);
+    margin-bottom: 8px;
+  }
+
+  .total-value {
+    font-family: var(--font-display);
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: var(--accent);
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .total-note {
+    font-size: 11px;
+    color: var(--gray-400);
+    margin-top: 6px;
+  }
+
+  /* ─── MÍDIA BOX ──────────────────────────────────────── */
+  .media-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 32px;
+  }
+
+  .media-card {
+    border-radius: 14px;
+    padding: 24px;
+    border: 1px solid;
+  }
+
+  .media-card.min {
+    background: var(--white);
+    border-color: var(--gray-100);
+  }
+
+  .media-card.rec {
+    background: #0A2A14;
+    border-color: #1A5630;
+  }
+
+  .media-tag {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 999px;
+    display: inline-block;
+    margin-bottom: 16px;
+  }
+
+  .media-card.min .media-tag { background: var(--gray-100); color: var(--gray-600); }
+  .media-card.rec .media-tag { background: #1A5630; color: #5DFF90; }
+
+  .media-title {
+    font-family: var(--font-display);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+
+  .media-card.min .media-title { color: var(--black); }
+  .media-card.rec .media-title { color: var(--white); }
+
+  .media-desc { font-size: 12px; margin-bottom: 20px; color: var(--gray-400); }
+
+  .media-amount {
+    font-family: var(--font-display);
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+
+  .media-card.min .media-amount { color: var(--black); }
+  .media-card.rec .media-amount { color: #5DFF90; }
+
+  .media-note {
+    font-size: 11px;
+    color: var(--gray-400);
+    margin-top: 4px;
+  }
+
+  /* ─── RETORNO ────────────────────────────────────────── */
+  .roi-box {
+    background: var(--white);
+    border: 1px solid var(--gray-100);
+    border-radius: 16px;
+    padding: 32px;
+    margin-top: 24px;
+  }
+
+  .roi-title {
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--black);
+    margin-bottom: 20px;
+  }
+
+  .roi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+  }
+
+  .roi-cell { }
+  .roi-cell-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--gray-400);
+    margin-bottom: 6px;
+  }
+
+  .roi-cell-value {
+    font-family: var(--font-display);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--black);
+  }
+
+  .roi-cell-value.green { color: #1A6E2E; }
+
+  /* ─── CONSIDERAÇÕES ──────────────────────────────────── */
+  .conside-box {
+    background: var(--white);
+    border: 1px solid var(--gray-100);
+    border-radius: 16px;
+    padding: 32px;
+    margin-top: 32px;
+  }
+
+  .conside-text {
+    font-size: 15px;
+    color: var(--gray-600);
+    line-height: 1.8;
+    margin-bottom: 20px;
+  }
+
+  .conside-note {
+    font-size: 12px;
+    color: var(--gray-400);
+    border-top: 1px solid var(--gray-100);
+    padding-top: 16px;
+    line-height: 1.7;
+  }
+
+  /* ─── ASSINATURA ─────────────────────────────────────── */
+  .sign-box {
+    background: var(--black);
+    color: var(--white);
+    border-radius: 20px;
+    padding: 48px;
+    margin-top: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 32px;
+  }
+
+  .sign-left { }
+
+  .sign-tag {
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 16px;
+  }
+
+  .sign-headline {
+    font-family: var(--font-display);
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 16px;
+    max-width: 420px;
+  }
+
+  .sign-contact {
+    font-size: 13px;
+    color: var(--gray-400);
+    line-height: 1.8;
+  }
+
+  .sign-contact strong {
+    color: var(--white);
+    font-weight: 500;
+  }
+
+  .sign-right {
+    text-align: right;
+    flex-shrink: 0;
+  }
+
+  .sign-logo {
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--gray-400);
+    margin-bottom: 6px;
+  }
+
+  .sign-logo span { color: var(--accent); }
+
+  .sign-tagline {
+    font-size: 11px;
+    color: #444;
+    letter-spacing: 0.04em;
+  }
+
+  /* ─── MEDIA QUERY ────────────────────────────────────── */
+  @media (max-width: 700px) {
+    .cover { padding: 32px 24px; }
+    .page { padding: 0 20px 60px; }
+    .tour-grid { grid-template-columns: 1fr 1fr; }
+    .meta-grid { grid-template-columns: repeat(2, 1fr); }
+    .scope-cols { grid-template-columns: 1fr; }
+    .invest-grid { grid-template-columns: 1fr; }
+    .media-cols { grid-template-columns: 1fr; }
+    .roi-grid { grid-template-columns: repeat(2, 1fr); }
+    .total-box { grid-template-columns: 1fr; text-align: left; }
+    .total-cta { text-align: left; }
+    .sign-box { flex-direction: column; align-items: flex-start; }
+    .sign-right { text-align: left; }
+    .phase-row { grid-template-columns: 1fr; }
+  }
+
+  @media print {
+    body { background: white; }
+    .cover { min-height: 0; page-break-after: always; }
+    .section { page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ───────────── CAPA ───────────── -->
+<section class="cover">
+  <header class="cover-header">
+    <div class="cover-logo">Digital <span>Brain</span></div>
+    <div class="cover-tag">Proposta Confidencial · Jun 2026</div>
+  </header>
+
+  <div class="cover-body">
+    <p class="cover-eyebrow">Gestão Estratégica de Tráfego Pago</p>
+    <h1 class="cover-headline">
+      Preencher as<br>
+      <span class="hl">360 vagas</span><br>
+      do Roadshow<br>Builderz 2026.
+    </h1>
+    <p class="cover-sub">
+      Infraestrutura completa de anúncios, gestão estratégica de Meta Ads e LinkedIn Ads, e rastreamento de resultados — para cada parada da tour em 6 capitais.
+    </p>
+    <div class="cover-stats">
+      <div class="cover-stat">
+        <p class="cover-stat-label">Cidades</p>
+        <p class="cover-stat-value">6</p>
+      </div>
+      <div class="cover-stat">
+        <p class="cover-stat-label">Meta total</p>
+        <p class="cover-stat-value">360 pax</p>
+      </div>
+      <div class="cover-stat">
+        <p class="cover-stat-label">Pot. faturamento</p>
+        <p class="cover-stat-value">R$ 118k</p>
+      </div>
+      <div class="cover-stat">
+        <p class="cover-stat-label">Início imediato</p>
+        <p class="cover-stat-value">Jun 2026</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="cover-footer">
+    <span>Digital Brain · Marketing · Automações · Inteligência Artificial</span>
+    <span>Para: Builderz Events 26</span>
+  </footer>
+</section>
+
+<!-- ───────────── CONTEÚDO ───────────── -->
+<main class="page">
+
+  <!-- OBJETIVO -->
+  <section class="section">
+    <p class="section-eyebrow">01 — Objetivo</p>
+    <h2 class="section-title">A missão:<br>lotar cada parada da tour.</h2>
+    <p class="section-lead">
+      O Roadshow Builderz 2026 percorre 6 capitais do Brasil com imersões hands-on em IA e desenvolvimento de aplicativos. Nossa função é garantir a ocupação máxima de vagas em cada cidade através de campanhas de aquisição precisas e otimizadas.
+    </p>
+
+    <div class="tour-grid">
+      <div class="tour-card">
+        <span class="tour-order">Parada 01</span>
+        <span class="tour-city">Rio de Janeiro</span>
+        <span class="tour-state">RJ</span>
+        <span class="tour-date">11/07/2026</span>
+        <span class="tour-period">Divulgação: 10/06 → 11/07</span>
+      </div>
+      <div class="tour-card">
+        <span class="tour-order">Parada 02</span>
+        <span class="tour-city">Belo Horizonte</span>
+        <span class="tour-state">MG</span>
+        <span class="tour-date">18/07/2026</span>
+        <span class="tour-period">Divulgação: 20/06 → 18/07</span>
+      </div>
+      <div class="tour-card">
+        <span class="tour-order">Parada 03</span>
+        <span class="tour-city">São Paulo</span>
+        <span class="tour-state">SP</span>
+        <span class="tour-date">25/07/2026</span>
+        <span class="tour-period">Divulgação: 01/07 → 25/07</span>
+      </div>
+      <div class="tour-card">
+        <span class="tour-order">Parada 04</span>
+        <span class="tour-city">Curitiba</span>
+        <span class="tour-state">PR</span>
+        <span class="tour-date">01/08/2026</span>
+        <span class="tour-period">Divulgação: 10/07 → 01/08</span>
+      </div>
+      <div class="tour-card">
+        <span class="tour-order">Parada 05</span>
+        <span class="tour-city">Florianópolis</span>
+        <span class="tour-state">SC</span>
+        <span class="tour-date">08/08/2026</span>
+        <span class="tour-period">Divulgação: 15/07 → 08/08</span>
+      </div>
+      <div class="tour-card">
+        <span class="tour-order">Parada 06</span>
+        <span class="tour-city">Porto Alegre</span>
+        <span class="tour-state">RS</span>
+        <span class="tour-date">15/08/2026</span>
+        <span class="tour-period">Divulgação: 20/07 → 15/08</span>
+      </div>
+    </div>
+
+    <div class="meta-grid">
+      <div class="meta-card">
+        <p class="meta-label">Vagas por cidade</p>
+        <p class="meta-value">60</p>
+        <p class="meta-note">Capacity limitada</p>
+      </div>
+      <div class="meta-card">
+        <p class="meta-label">Meta total</p>
+        <p class="meta-value">360</p>
+        <p class="meta-note">Participantes</p>
+      </div>
+      <div class="meta-card">
+        <p class="meta-label">Ticket atual</p>
+        <p class="meta-value">R$&nbsp;329</p>
+        <p class="meta-note">Por participante</p>
+      </div>
+      <div class="meta-card">
+        <p class="meta-label">Pot. faturamento</p>
+        <p class="meta-value accent">R$&nbsp;118k</p>
+        <p class="meta-note">Com 100% de ocupação</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ESCOPO -->
+  <section class="section">
+    <p class="section-eyebrow">02 — Escopo</p>
+    <h2 class="section-title">O que entregamos,<br>do zero ao resultado.</h2>
+    <p class="section-lead">
+      A Digital Brain assume a operação completa: configuração da infraestrutura, criação das campanhas e gestão contínua até o último evento da tour.
+    </p>
+
+    <div class="scope-cols">
+      <div class="scope-block">
+        <div class="scope-block-header">
+          <div class="scope-icon blue">f</div>
+          <span class="scope-block-title">Meta Ads</span>
+        </div>
+        <ul class="scope-list">
+          <li>Criação e configuração do Business Manager</li>
+          <li>Setup da conta de anúncios</li>
+          <li>Configuração do Pixel Meta</li>
+          <li>API de Conversões (CAPI)</li>
+          <li>Eventos de conversão personalizados</li>
+          <li>Integração com landing pages</li>
+          <li>Campanhas de conversão, remarketing e escala</li>
+        </ul>
+      </div>
+      <div class="scope-block">
+        <div class="scope-block-header">
+          <div class="scope-icon dark">in</div>
+          <span class="scope-block-title">LinkedIn Ads</span>
+        </div>
+        <ul class="scope-list">
+          <li>Configuração da conta de anúncios</li>
+          <li>Instalação da Insight Tag</li>
+          <li>Configuração de conversões</li>
+          <li>Criação de públicos estratégicos</li>
+          <li>Segmentação por cargo e setor</li>
+          <li>Campanhas focadas em decision makers e devs</li>
+          <li>Remarketing cross-plataforma</li>
+        </ul>
+      </div>
+      <div class="scope-block">
+        <div class="scope-block-header">
+          <div class="scope-icon green">📊</div>
+          <span class="scope-block-title">Rastreamento e Gestão</span>
+        </div>
+        <ul class="scope-list">
+          <li>Configuração de eventos de conversão</li>
+          <li>Estruturação de públicos personalizados</li>
+          <li>Dashboard de acompanhamento em tempo real</li>
+          <li>Segmentação geográfica por cidade</li>
+          <li>Otimizações contínuas</li>
+          <li>Escala das campanhas de melhor desempenho</li>
+          <li>Relatórios e reuniões estratégicas</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ESTRATÉGIA -->
+  <section class="section">
+    <p class="section-eyebrow">03 — Estratégia</p>
+    <h2 class="section-title">Como chegamos<br>às 360 vagas preenchidas.</h2>
+    <p class="section-lead">
+      A operação é dividida em duas fases consecutivas e complementares. A estruturação vem primeiro — sem ela, qualquer investimento em mídia é desperdício.
+    </p>
+
+    <div class="phases">
+      <div class="phase-row">
+        <div class="phase-num">Fase 01</div>
+        <div class="phase-content">
+          <p class="phase-title">Estruturação e Implementação</p>
+          <p class="phase-desc">
+            Criação e configuração de todos os ativos digitais necessários para rastrear, mensurar e otimizar as campanhas com precisão. É a base que sustenta todo o desempenho da operação.
+          </p>
+          <div class="tags">
+            <span class="tag">Business Manager</span>
+            <span class="tag">Pixel Meta</span>
+            <span class="tag">API de Conversões</span>
+            <span class="tag">Insight Tag LinkedIn</span>
+            <span class="tag">Eventos customizados</span>
+            <span class="tag">Dashboard de resultados</span>
+            <span class="tag">Públicos personalizados</span>
+          </div>
+        </div>
+      </div>
+      <div class="phase-row">
+        <div class="phase-num">Fase 02</div>
+        <div class="phase-content">
+          <p class="phase-title">Gestão Estratégica de Tráfego</p>
+          <p class="phase-desc">
+            Planejamento, criação e execução das campanhas para cada cidade, com cronograma ajustado à data de cada parada. Inclui otimizações contínuas, remarketing e escala das campanhas vencedoras.
+          </p>
+          <div class="tags">
+            <span class="tag">Campanhas de conversão</span>
+            <span class="tag">Reconhecimento de marca</span>
+            <span class="tag">Remarketing</span>
+            <span class="tag">Engajamento</span>
+            <span class="tag">Segmentação geográfica</span>
+            <span class="tag">Segmentação por interesse</span>
+            <span class="tag">Otimização contínua</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- INVESTIMENTO EM MÍDIA -->
+  <section class="section">
+    <p class="section-eyebrow">04 — Investimento em Mídia</p>
+    <h2 class="section-title">Combustível para<br>as campanhas.</h2>
+    <p class="section-lead">
+      O investimento em mídia é pago diretamente às plataformas (Meta e LinkedIn). A Digital Brain define a alocação estratégica entre elas e gerencia o budget ao longo de toda a tour.
+    </p>
+
+    <!-- DISTRIBUIÇÃO DE VERBA -->
+    <div style="background:var(--white); border:1px solid var(--gray-100); border-radius:16px; padding:28px; margin-bottom:16px;">
+      <p style="font-family:var(--font-display); font-size:14px; font-weight:600; color:var(--black); margin-bottom:20px;">Como o budget é distribuído entre as plataformas</p>
+
+      <div style="margin-bottom:20px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <div style="display:flex; align-items:center; gap:10px;">
+            <div style="width:10px; height:10px; border-radius:50%; background:#0057FF; flex-shrink:0;"></div>
+            <span style="font-size:14px; font-weight:600; color:var(--black);">Meta Ads</span>
+            <span style="font-size:12px; color:var(--gray-400);">Instagram · Facebook · Reels</span>
+          </div>
+          <span style="font-family:var(--font-display); font-size:20px; font-weight:700; color:#0057FF;">80%</span>
+        </div>
+        <div style="height:10px; background:var(--gray-100); border-radius:999px; overflow:hidden;">
+          <div style="width:80%; height:100%; background:#0057FF; border-radius:999px;"></div>
+        </div>
+        <p style="font-size:12px; color:var(--gray-400); margin-top:6px;">Alcance massivo, remarketing e conversão. Volume e custo por lead mais eficiente para o público geral.</p>
+      </div>
+
+      <div>
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <div style="display:flex; align-items:center; gap:10px;">
+            <div style="width:10px; height:10px; border-radius:50%; background:#444; flex-shrink:0;"></div>
+            <span style="font-size:14px; font-weight:600; color:var(--black);">LinkedIn Ads</span>
+            <span style="font-size:12px; color:var(--gray-400);">Devs · Designers · Founders · Executivos</span>
+          </div>
+          <span style="font-family:var(--font-display); font-size:20px; font-weight:700; color:var(--black);">20%</span>
+        </div>
+        <div style="height:10px; background:var(--gray-100); border-radius:999px; overflow:hidden;">
+          <div style="width:20%; height:100%; background:#444; border-radius:999px;"></div>
+        </div>
+        <p style="font-size:12px; color:var(--gray-400); margin-top:6px;">Segmentação precisa por cargo e setor. Ideal para atrair o perfil B2B — empresários, líderes de tecnologia e decision makers.</p>
+      </div>
+
+      <div style="margin-top:20px; border-top:1px solid var(--gray-100); padding-top:16px; background:var(--off-white); border-radius:10px; padding:14px 16px; display:flex; align-items:flex-start; gap:10px;">
+        <span style="font-size:16px; flex-shrink:0;">💡</span>
+        <p style="font-size:12px; color:var(--gray-600); line-height:1.6;"><strong style="color:var(--black);">Por que essa divisão?</strong> O Meta entrega volume e retargeting a custo baixo. O LinkedIn acessa com precisão o público B2B — profissionais que tomam decisões de investimento e têm o perfil ideal para o evento. A combinação maximiza cobertura sem desperdiçar verba.</p>
+      </div>
+    </div>
+
+    <!-- REFERÊNCIA DE MERCADO -->
+    <div style="background:var(--black); border-radius:16px; padding:28px; margin-bottom:16px;">
+      <p style="font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:#555; margin-bottom:12px;">Referência de mercado</p>
+      <p style="font-family:var(--font-display); font-size:16px; font-weight:600; color:var(--white); margin-bottom:6px;">O que é uma operação séria de mídia paga?</p>
+      <p style="font-size:13px; color:#888; margin-bottom:24px; line-height:1.6;">Para eventos B2B com ticket acima de R$ 300 e múltiplas cidades, o mercado trabalha com estas referências:</p>
+
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:16px;">
+        <div style="background:#111; border-radius:12px; padding:20px;">
+          <p style="font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:#555; margin-bottom:8px;">Investimento diário</p>
+          <p style="font-family:var(--font-display); font-size:26px; font-weight:700; color:var(--accent); line-height:1;">R$ 50 – 100</p>
+          <p style="font-size:12px; color:#666; margin-top:4px;">por dia, por cidade ativa</p>
+        </div>
+        <div style="background:#111; border-radius:12px; padding:20px;">
+          <p style="font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:#555; margin-bottom:8px;">Investimento mensal</p>
+          <p style="font-family:var(--font-display); font-size:26px; font-weight:700; color:var(--accent); line-height:1;">R$ 3k – 6k</p>
+          <p style="font-size:12px; color:#666; margin-top:4px;">para uma operação com resultado real</p>
+        </div>
+      </div>
+
+      <div style="background:#111; border-radius:10px; padding:16px; border-left:3px solid var(--accent);">
+        <p style="font-size:12px; color:#888; line-height:1.7;">Abaixo desse patamar, os algoritmos das plataformas não têm dados suficientes para otimizar — o que resulta em custo por lead alto e dificuldade de escalar. <span style="color:#CCC;">A recomendação de R$ 15.000 para toda a tour está dentro dessa faixa saudável.</span></p>
+      </div>
+    </div>
+
+    <div class="media-cols">
+      <div class="media-card min">
+        <span class="media-tag">Investimento Mínimo</span>
+        <p class="media-title">Presença básica nas 6 cidades</p>
+        <p class="media-desc">Budget mínimo para ativar campanhas em todas as paradas. Funciona, mas com margem menor de otimização e escala.</p>
+        <div style="margin-bottom:12px;">
+          <p class="media-amount">R$ 10.000</p>
+          <p class="media-note">≈ R$ 1.667 por cidade · R$ 55/dia médio</p>
+        </div>
+        <div style="border-top:1px solid var(--gray-100); padding-top:12px; display:flex; flex-direction:column; gap:4px;">
+          <p style="font-size:11px; color:var(--gray-400);">Meta Ads (80%) → <strong style="color:var(--black);">R$ 8.000</strong></p>
+          <p style="font-size:11px; color:var(--gray-400);">LinkedIn Ads (20%) → <strong style="color:var(--black);">R$ 2.000</strong></p>
+        </div>
+      </div>
+      <div class="media-card rec">
+        <span class="media-tag">Recomendado</span>
+        <p class="media-title">Cobertura estratégica completa</p>
+        <p class="media-desc">Budget ideal para escalar campanhas vencedoras, remarketing robusto e pressão consistente na reta final de cada evento.</p>
+        <div style="margin-bottom:12px;">
+          <p class="media-amount">R$ 15.000</p>
+          <p class="media-note">≈ R$ 2.500 por cidade · R$ 83/dia médio</p>
+        </div>
+        <div style="border-top:1px solid #1A5630; padding-top:12px; display:flex; flex-direction:column; gap:4px;">
+          <p style="font-size:11px; color:#4A8C60;">Meta Ads (80%) → <strong style="color:#5DFF90;">R$ 12.000</strong></p>
+          <p style="font-size:11px; color:#4A8C60;">LinkedIn Ads (20%) → <strong style="color:#5DFF90;">R$ 3.000</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="roi-box">
+      <p class="roi-title">Projeção de retorno — cenário com investimento recomendado</p>
+      <div class="roi-grid">
+        <div class="roi-cell">
+          <p class="roi-cell-label">Investimento total</p>
+          <p class="roi-cell-value">R$ 17.194</p>
+        </div>
+        <div class="roi-cell">
+          <p class="roi-cell-label">Meta de receita</p>
+          <p class="roi-cell-value">R$ 118.764</p>
+        </div>
+        <div class="roi-cell">
+          <p class="roi-cell-label">ROI potencial</p>
+          <p class="roi-cell-value green">591%</p>
+        </div>
+        <div class="roi-cell">
+          <p class="roi-cell-label">Custo por participante</p>
+          <p class="roi-cell-value">R$ 47,76</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- INVESTIMENTO DOS SERVIÇOS -->
+  <section class="section">
+    <p class="section-eyebrow">05 — Investimento em Serviços</p>
+    <h2 class="section-title">Dois itens simples.<br>Sem surpresas.</h2>
+    <p class="section-lead">
+      A estrutura de honorários é composta por uma taxa única de setup e uma mensalidade de gestão — válida durante o período total da tour.
+    </p>
+
+    <div class="invest-grid">
+      <div class="invest-card">
+        <span class="invest-badge ghost">Taxa única</span>
+        <p class="invest-title">Setup Inicial</p>
+        <p class="invest-subtitle">Implementação completa da infraestrutura de anúncios, rastreamento e integração com as landing pages do evento.</p>
+        <p class="invest-price">R$ 597</p>
+        <p class="invest-period">Cobrado uma única vez na contratação</p>
+        <ul class="invest-items">
+          <li>Configuração do Business Manager</li>
+          <li>Pixel Meta + API de Conversões</li>
+          <li>Insight Tag LinkedIn</li>
+          <li>Eventos de conversão</li>
+          <li>Integração com landing pages</li>
+          <li>Dashboard de resultados</li>
+        </ul>
+      </div>
+      <div class="invest-card featured">
+        <span class="invest-badge">Gestão mensal</span>
+        <p class="invest-title">Gestão Estratégica de Tráfego</p>
+        <p class="invest-subtitle">Operação completa das campanhas com planejamento, execução, otimizações e relatórios durante toda a tour.</p>
+        <p class="invest-price">R$ 1.597</p>
+        <p class="invest-period">Por mês · durante a tour</p>
+        <ul class="invest-items">
+          <li>Planejamento e criação de campanhas</li>
+          <li>Gestão Meta Ads</li>
+          <li>Gestão LinkedIn Ads</li>
+          <li>Remarketing estratégico</li>
+          <li>Relatórios de performance</li>
+          <li>Otimizações contínuas</li>
+          <li>Reuniões estratégicas</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="total-box">
+      <div class="total-breakdown">
+        <p style="font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:#555; margin-bottom:4px;">Resumo do investimento inicial</p>
+        <div class="total-line">
+          <span class="tl-label">Setup inicial (taxa única)</span>
+          <span class="tl-val">R$ 597,00</span>
+        </div>
+        <div class="total-line">
+          <span class="tl-label">Gestão de tráfego (1º mês)</span>
+          <span class="tl-val">R$ 1.597,00</span>
+        </div>
+        <div class="total-line">
+          <span class="tl-label">Subtotal serviços</span>
+          <span class="tl-val">R$ 2.194,00</span>
+        </div>
+        <div class="total-line">
+          <span class="tl-label">Investimento recomendado em mídia</span>
+          <span class="tl-val">R$ 15.000,00</span>
+        </div>
+      </div>
+      <div class="total-cta">
+        <p class="total-label">Total sugerido para início</p>
+        <p class="total-value">R$ 17.194</p>
+        <p class="total-note">Mídia paga diretamente às plataformas</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- CONSIDERAÇÕES -->
+  <section class="section">
+    <p class="section-eyebrow">06 — Considerações Finais</p>
+    <h2 class="section-title">Parceria estratégica,<br>não só execução.</h2>
+
+    <div class="conside-box">
+      <p class="conside-text">
+        A Digital Brain atua como parceira estratégica na aquisição de participantes para o Roadshow Builderz 2026. Nossa abordagem combina dados, tecnologia e otimização contínua para maximizar a ocupação das vagas disponíveis em cada cidade.
+      </p>
+      <p class="conside-text">
+        Estamos prontos para iniciar imediatamente a estruturação da operação — o cronograma é apertado, e cada dia de antecedência representa mais margem para otimização e melhores resultados.
+      </p>
+      <p class="conside-note">
+        Os resultados dependem de fatores como atratividade da oferta, competitividade do mercado, prazo disponível para divulgação, qualidade dos criativos produzidos pelo cliente e volume de investimento aprovado para mídia. A Digital Brain não garante resultados específicos de vendas, mas se compromete com a excelência técnica e estratégica da operação.
+      </p>
+    </div>
+  </section>
+
+  <!-- ASSINATURA -->
+  <div class="sign-box">
+    <div class="sign-left">
+      <p class="sign-tag">Pronto para começar</p>
+      <h3 class="sign-headline">Vamos lotar o Roadshow Builderz 2026 juntos?</h3>
+      <div class="sign-contact">
+        <p><strong>Digital Brain</strong></p>
+        <p>Marketing · Automações · Inteligência Artificial</p>
+        <p style="margin-top:8px;">Proposta válida por 15 dias a partir da data de envio.</p>
+      </div>
+    </div>
+    <div class="sign-right">
+      <p class="sign-logo">Digital <span>Brain</span></p>
+      <p class="sign-tagline">Marketing · Automações · IA</p>
+    </div>
+  </div>
+
+</main>
+</body>
+</html>
