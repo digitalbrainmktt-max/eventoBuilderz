@@ -912,4 +912,383 @@ export const scheduledPosts: ScheduledPost[] = [
     status: "failed",
     createdAt: "2026-06-22T15:00:00",
   },
+  {
+    id: "sp-8",
+    hook: "3 erros que matam seu engajamento",
+    angle: "Análise de métricas reais: o que derruba alcance e como corrigir cada erro",
+    cta: "Salva e compartilha com quem precisa ouvir isso",
+    caption: buildCaption(
+      "3 erros que matam seu engajamento",
+      "Análise de métricas reais: o que derruba alcance e como corrigir cada erro",
+      "Salva e compartilha com quem precisa ouvir isso"
+    ),
+    platforms: ["instagram", "tiktok"],
+    scheduledFor: "2026-06-02T10:00:00",
+    status: "published",
+    createdAt: "2026-06-01T08:00:00",
+  },
+  {
+    id: "sp-9",
+    hook: "Como eu crio 1 semana de conteúdo em 2 horas",
+    angle: "Walkthrough do meu sistema de batch: roteiro → gravação → edição com IA",
+    cta: "Comenta BATCH que eu te mando o checklist",
+    caption: buildCaption(
+      "Como eu crio 1 semana de conteúdo em 2 horas",
+      "Walkthrough do meu sistema de batch: roteiro → gravação → edição com IA",
+      "Comenta BATCH que eu te mando o checklist"
+    ),
+    platforms: ["instagram", "youtube"],
+    scheduledFor: "2026-06-04T14:00:00",
+    status: "published",
+    createdAt: "2026-06-03T09:00:00",
+  },
+  {
+    id: "sp-10",
+    hook: "O segredo é a legenda, não o vídeo",
+    angle: "Mostrar 3 legendas que converteram vs 3 que não fizeram nada — o padrão escondido",
+    cta: "Segue pra mais breakdowns como esse",
+    caption: buildCaption(
+      "O segredo é a legenda, não o vídeo",
+      "Mostrar 3 legendas que converteram vs 3 que não fizeram nada — o padrão escondido",
+      "Segue pra mais breakdowns como esse"
+    ),
+    platforms: ["instagram"],
+    scheduledFor: "2026-06-06T10:00:00",
+    status: "published",
+    createdAt: "2026-06-05T12:00:00",
+  },
+  {
+    id: "sp-11",
+    hook: "Se você não está usando essa ferramenta, está atrasado",
+    angle: "Demo de uma ferramenta de IA para edição de vídeo — antes e depois em tempo real",
+    cta: "Comenta FERRAMENTA que eu te mando o link",
+    caption: buildCaption(
+      "Se você não está usando essa ferramenta, está atrasado",
+      "Demo de uma ferramenta de IA para edição de vídeo — antes e depois em tempo real",
+      "Comenta FERRAMENTA que eu te mando o link"
+    ),
+    platforms: ["instagram", "tiktok", "youtube"],
+    scheduledFor: "2026-06-09T09:00:00",
+    status: "published",
+    createdAt: "2026-06-08T10:00:00",
+  },
+  {
+    id: "sp-12",
+    hook: "Eu perdi 2.000 seguidores por causa disso",
+    angle: "Storytelling pessoal: o erro que cometi e a lição que aprendi sobre autenticidade",
+    cta: "Já passou por isso? Comenta sua experiência",
+    caption: buildCaption(
+      "Eu perdi 2.000 seguidores por causa disso",
+      "Storytelling pessoal: o erro que cometi e a lição que aprendi sobre autenticidade",
+      "Já passou por isso? Comenta sua experiência"
+    ),
+    platforms: ["instagram", "linkedin"],
+    scheduledFor: "2026-06-11T16:00:00",
+    status: "published",
+    createdAt: "2026-06-10T14:00:00",
+  },
+  {
+    id: "sp-13",
+    hook: "Hack de stories que triplicou minhas respostas",
+    angle: "Tutorial rápido: enquete + caixa de perguntas + countdown — a sequência perfeita",
+    cta: "Testa hoje e me marca no resultado",
+    caption: buildCaption(
+      "Hack de stories que triplicou minhas respostas",
+      "Tutorial rápido: enquete + caixa de perguntas + countdown — a sequência perfeita",
+      "Testa hoje e me marca no resultado"
+    ),
+    platforms: ["instagram"],
+    scheduledFor: "2026-06-13T10:00:00",
+    status: "published",
+    createdAt: "2026-06-12T08:00:00",
+  },
+  {
+    id: "sp-14",
+    hook: "A diferença entre 1K e 100K views é essa",
+    angle: "Comparação lado a lado: reel que flopou vs reel que viralizou — mesmo tema, hooks diferentes",
+    cta: "Qual hook você usaria? Comenta A ou B",
+    caption: buildCaption(
+      "A diferença entre 1K e 100K views é essa",
+      "Comparação lado a lado: reel que flopou vs reel que viralizou — mesmo tema, hooks diferentes",
+      "Qual hook você usaria? Comenta A ou B"
+    ),
+    platforms: ["instagram", "tiktok"],
+    scheduledFor: "2026-06-16T14:00:00",
+    status: "published",
+    createdAt: "2026-06-15T09:00:00",
+  },
+  {
+    id: "sp-15",
+    hook: "Por que você deveria parar de seguir gurus",
+    angle: "Opinião polêmica: mostrar como a maioria dos gurus vende sonho, não resultado",
+    cta: "Concorda ou discorda? Comenta tua opinião",
+    caption: buildCaption(
+      "Por que você deveria parar de seguir gurus",
+      "Opinião polêmica: mostrar como a maioria dos gurus vende sonho, não resultado",
+      "Concorda ou discorda? Comenta tua opinião"
+    ),
+    platforms: ["instagram", "linkedin"],
+    scheduledFor: "2026-06-18T09:00:00",
+    status: "published",
+    createdAt: "2026-06-17T11:00:00",
+  },
+  {
+    id: "sp-16",
+    hook: "Minha rotina de criação às 5h da manhã",
+    angle: "Vlog estilo dia-a-dia: mostrar o processo real sem filtro",
+    cta: "Você é criador matutino ou noturno? Comenta",
+    caption: buildCaption(
+      "Minha rotina de criação às 5h da manhã",
+      "Vlog estilo dia-a-dia: mostrar o processo real sem filtro",
+      "Você é criador matutino ou noturno? Comenta"
+    ),
+    platforms: ["instagram", "youtube"],
+    scheduledFor: "2026-06-20T10:00:00",
+    status: "published",
+    createdAt: "2026-06-19T07:00:00",
+  },
+  {
+    id: "sp-17",
+    hook: "IA vs Criatividade humana — quem vence?",
+    angle: "Experimento: peço pra IA e pra mim criarmos o mesmo roteiro, público vota o melhor",
+    cta: "Vota nos comentários: A ou B — revelo quem fez o quê amanhã",
+    caption: buildCaption(
+      "IA vs Criatividade humana — quem vence?",
+      "Experimento: peço pra IA e pra mim criarmos o mesmo roteiro, público vota o melhor",
+      "Vota nos comentários: A ou B — revelo quem fez o quê amanhã"
+    ),
+    platforms: ["instagram", "tiktok", "youtube", "linkedin"],
+    scheduledFor: "2026-06-29T10:00:00",
+    status: "scheduled",
+    createdAt: "2026-06-26T16:00:00",
+  },
+  {
+    id: "sp-18",
+    hook: "O melhor investimento que fiz como criador",
+    angle: "Revelar os 3 investimentos (ferramenta, curso, mentoria) que mais deram retorno",
+    cta: "Qual foi o melhor investimento que VOCÊ fez? Comenta",
+    caption: buildCaption(
+      "O melhor investimento que fiz como criador",
+      "Revelar os 3 investimentos (ferramenta, curso, mentoria) que mais deram retorno",
+      "Qual foi o melhor investimento que VOCÊ fez? Comenta"
+    ),
+    platforms: ["instagram", "linkedin"],
+    scheduledFor: "2026-06-30T14:00:00",
+    status: "scheduled",
+    createdAt: "2026-06-26T17:00:00",
+  },
 ];
+
+// Em Alta data
+export type TrendTag = "potencial de hook" | "explicar" | "pular";
+
+export interface TrendSource {
+  id: string;
+  name: string;
+  type: "blog" | "rss" | "social" | "newsletter";
+}
+
+export const trendSources: TrendSource[] = [
+  { id: "ts-1", name: "Blog da Anthropic", type: "blog" },
+  { id: "ts-2", name: "Blog da OpenAI", type: "blog" },
+  { id: "ts-3", name: "TechCrunch", type: "rss" },
+  { id: "ts-4", name: "The Verge", type: "rss" },
+  { id: "ts-5", name: "Ars Technica", type: "rss" },
+  { id: "ts-6", name: "9to5Mac", type: "rss" },
+  { id: "ts-7", name: "X Trending (Tech)", type: "social" },
+  { id: "ts-8", name: "X Trending (AI)", type: "social" },
+  { id: "ts-9", name: "Hacker News", type: "social" },
+  { id: "ts-10", name: "TLDR Newsletter", type: "newsletter" },
+  { id: "ts-11", name: "Ben's Bites", type: "newsletter" },
+  { id: "ts-12", name: "The Neuron", type: "newsletter" },
+];
+
+export interface TrendingItem {
+  id: string;
+  title: string;
+  summary: string;
+  sourceId: string;
+  sourceName: string;
+  tag: TrendTag;
+  hookPotential: number;
+  hookSuggestion?: string;
+  publishedAt: string;
+  url: string;
+}
+
+export const trendingItems: TrendingItem[] = [
+  {
+    id: "tr-1",
+    title: "Claude Code lança agentes autônomos que rodam em background",
+    summary: "Anthropic anuncia que o Claude Code agora pode disparar agentes que trabalham de forma autônoma em repositórios, criando PRs, corrigindo bugs e respondendo reviews sem intervenção humana.",
+    sourceId: "ts-1",
+    sourceName: "Blog da Anthropic",
+    tag: "potencial de hook",
+    hookPotential: 10,
+    hookSuggestion: "Essa IA acabou de aprender a programar SOZINHA — e o que isso significa pra você",
+    publishedAt: "2026-06-26T08:00:00",
+    url: "#",
+  },
+  {
+    id: "tr-2",
+    title: "OpenAI anuncia GPT-5 Turbo com janela de 1M tokens",
+    summary: "A nova versão do GPT-5 tem janela de contexto de 1 milhão de tokens, velocidade 3x maior e custo 40% menor. Foco em agentes e tool use avançado.",
+    sourceId: "ts-2",
+    sourceName: "Blog da OpenAI",
+    tag: "potencial de hook",
+    hookPotential: 10,
+    hookSuggestion: "O GPT-5 Turbo pode ler um livro inteiro de uma vez — aqui está o que muda",
+    publishedAt: "2026-06-26T06:00:00",
+    url: "#",
+  },
+  {
+    id: "tr-3",
+    title: "Apple integra IA generativa no iOS 20 com processamento on-device",
+    summary: "Apple Intelligence 2.0 roda modelos de linguagem localmente no iPhone, sem enviar dados para a nuvem. Foco em privacidade e velocidade.",
+    sourceId: "ts-6",
+    sourceName: "9to5Mac",
+    tag: "potencial de hook",
+    hookPotential: 9,
+    hookSuggestion: "Seu iPhone agora tem uma IA que roda SEM internet — e é mais rápida que o ChatGPT",
+    publishedAt: "2026-06-25T14:00:00",
+    url: "#",
+  },
+  {
+    id: "tr-4",
+    title: "Estudo mostra que 68% dos criadores de conteúdo já usam IA no workflow",
+    summary: "Pesquisa da Creator Economy Lab com 5.000 criadores revela que a maioria já usa IA para roteiros, edição e legendas. Apenas 12% usam para estratégia.",
+    sourceId: "ts-10",
+    sourceName: "TLDR Newsletter",
+    tag: "potencial de hook",
+    hookPotential: 8,
+    hookSuggestion: "68% dos criadores já usam IA — mas quase ninguém usa do jeito CERTO",
+    publishedAt: "2026-06-25T10:00:00",
+    url: "#",
+  },
+  {
+    id: "tr-5",
+    title: "TikTok testa feed 'AI-curated' com recomendações personalizadas por conversa",
+    summary: "Nova feature do TikTok permite que o usuário converse com a IA para receber um feed personalizado por interesse, substituindo o scroll infinito.",
+    sourceId: "ts-3",
+    sourceName: "TechCrunch",
+    tag: "potencial de hook",
+    hookPotential: 8,
+    hookSuggestion: "O TikTok acabou de mudar TUDO — e criadores que não se adaptarem vão sumir",
+    publishedAt: "2026-06-25T08:00:00",
+    url: "#",
+  },
+  {
+    id: "tr-6",
+    title: "Meta lança Llama 4 com capacidade multimodal nativa",
+    summary: "O Llama 4 da Meta é open-source, roda imagem, vídeo e áudio nativamente, e compete diretamente com GPT-5 em benchmarks.",
+    sourceId: "ts-4",
+    sourceName: "The Verge",
+    tag: "explicar",
+    hookPotential: 7,
+    publishedAt: "2026-06-24T16:00:00",
+    url: "#",
+  },
+  {
+    id: "tr-7",
+    title: "Instagram remove contagem de likes em teste global",
+    summary: "O Instagram está testando a remoção da contagem de likes em mais 15 países, focando em 'saves' e 'shares' como métricas de qualidade.",
+    sourceId: "ts-7",
+    sourceName: "X Trending (Tech)",
+    tag: "explicar",
+    hookPotential: 7,
+    publishedAt: "2026-06-24T12:00:00",
+    url: "#",
+  },
+  {
+    id: "tr-8",
+    title: "Google DeepMind apresenta Gemini Ultra 2 com raciocínio de 30 passos",
+    summary: "Nova versão do Gemini consegue resolver problemas complexos em até 30 passos de raciocínio encadeado, superando humanos em testes de lógica.",
+    sourceId: "ts-5",
+    sourceName: "Ars Technica",
+    tag: "explicar",
+    hookPotential: 6,
+    publishedAt: "2026-06-24T09:00:00",
+    url: "#",
+  },
+  {
+    id: "tr-9",
+    title: "Novo estudo de Harvard sobre fadiga de conteúdo digital",
+    summary: "Pesquisadores de Harvard mostram que o tempo médio de atenção em reels caiu de 3.2 para 1.8 segundos em 2 anos. Sugerem formatos mais curtos e diretos.",
+    sourceId: "ts-9",
+    sourceName: "Hacker News",
+    tag: "explicar",
+    hookPotential: 6,
+    publishedAt: "2026-06-23T15:00:00",
+    url: "#",
+  },
+  {
+    id: "tr-10",
+    title: "Midjourney V7 gera vídeos de 60 segundos a partir de prompts",
+    summary: "A nova versão do Midjourney vai além de imagens e agora gera vídeos curtos de até 60 segundos com qualidade cinematográfica.",
+    sourceId: "ts-11",
+    sourceName: "Ben's Bites",
+    tag: "potencial de hook",
+    hookPotential: 9,
+    hookSuggestion: "Essa IA acabou de tornar editores de vídeo obsoletos — veja o resultado",
+    publishedAt: "2026-06-23T10:00:00",
+    url: "#",
+  },
+  {
+    id: "tr-11",
+    title: "LinkedIn muda algoritmo: posts longos perdem alcance",
+    summary: "O LinkedIn confirma que posts com mais de 1.300 caracteres terão alcance reduzido. Recomendação é focar em posts curtos e carrosséis.",
+    sourceId: "ts-8",
+    sourceName: "X Trending (AI)",
+    tag: "explicar",
+    hookPotential: 5,
+    publishedAt: "2026-06-22T14:00:00",
+    url: "#",
+  },
+  {
+    id: "tr-12",
+    title: "Startup brasileira levanta $50M para plataforma de creators",
+    summary: "A startup CreatorOS, de São Paulo, fecha rodada Series B para construir uma plataforma all-in-one para criadores de conteúdo no Brasil.",
+    sourceId: "ts-12",
+    sourceName: "The Neuron",
+    tag: "pular",
+    hookPotential: 3,
+    publishedAt: "2026-06-22T10:00:00",
+    url: "#",
+  },
+  {
+    id: "tr-13",
+    title: "YouTube Shorts aumenta limite para 3 minutos",
+    summary: "O YouTube expande o limite de Shorts de 60 segundos para 3 minutos, competindo diretamente com Reels e TikTok em formato.",
+    sourceId: "ts-3",
+    sourceName: "TechCrunch",
+    tag: "explicar",
+    hookPotential: 5,
+    publishedAt: "2026-06-21T16:00:00",
+    url: "#",
+  },
+  {
+    id: "tr-14",
+    title: "Novo chip da NVIDIA corta custo de inferência de IA em 80%",
+    summary: "A NVIDIA anuncia o Blackwell Ultra, chip que reduz o custo de rodar modelos de IA em 80%, tornando agentes de IA acessíveis para pequenas empresas.",
+    sourceId: "ts-5",
+    sourceName: "Ars Technica",
+    tag: "pular",
+    hookPotential: 2,
+    publishedAt: "2026-06-21T10:00:00",
+    url: "#",
+  },
+  {
+    id: "tr-15",
+    title: "Regulação europeia da IA entra em vigor — impacto para creators",
+    summary: "O AI Act da União Europeia exige que conteúdo gerado por IA seja marcado. Criadores que usam IA em vídeos precisarão de disclaimers.",
+    sourceId: "ts-4",
+    sourceName: "The Verge",
+    tag: "pular",
+    hookPotential: 4,
+    publishedAt: "2026-06-20T12:00:00",
+    url: "#",
+  },
+];
+
+export const dailyDigestTime = "07:00";
+export const digestChannels = ["Slack #content-ideas", "Email digitalbrain@gmail.com"];
