@@ -770,3 +770,146 @@ export const scrapedReels: ScrapedReel[] = [
     savedToVault: false,
   },
 ];
+
+// Agendador data
+export type Platform = "instagram" | "tiktok" | "youtube" | "linkedin";
+
+export interface PlatformConfig {
+  id: Platform;
+  label: string;
+  color: string;
+  via: string;
+}
+
+export const platformConfigs: PlatformConfig[] = [
+  { id: "instagram", label: "Instagram Reels", color: "bg-pink-500/15 text-pink-400", via: "Meta Graph API" },
+  { id: "tiktok", label: "TikTok", color: "bg-cyan-500/15 text-cyan-400", via: "TikTok Content API" },
+  { id: "youtube", label: "YouTube Shorts", color: "bg-red-500/15 text-red-400", via: "YouTube Data API v3" },
+  { id: "linkedin", label: "LinkedIn", color: "bg-blue-500/15 text-blue-400", via: "LinkedIn Marketing API" },
+];
+
+export type ScheduleStatus = "scheduled" | "draft" | "published" | "failed";
+
+export interface ScheduledPost {
+  id: string;
+  hook: string;
+  angle: string;
+  cta: string;
+  caption: string;
+  platforms: Platform[];
+  scheduledFor: string;
+  status: ScheduleStatus;
+  createdAt: string;
+}
+
+function buildCaption(hook: string, angle: string, cta: string): string {
+  return `${hook}\n\n${angle}\n\n${cta}\n\n#contentcreator #ia #marketing #reels`;
+}
+
+export const scheduledPosts: ScheduledPost[] = [
+  {
+    id: "sp-1",
+    hook: "A IA que vai te substituir se você não fizer isso",
+    angle: "Mostrar 3 skills que a IA não consegue replicar e como desenvolvê-las em 30 dias",
+    cta: "Salva esse reel e manda pra alguém que precisa ouvir isso",
+    caption: buildCaption(
+      "A IA que vai te substituir se você não fizer isso",
+      "Mostrar 3 skills que a IA não consegue replicar e como desenvolvê-las em 30 dias",
+      "Salva esse reel e manda pra alguém que precisa ouvir isso"
+    ),
+    platforms: ["instagram", "tiktok"],
+    scheduledFor: "2026-06-27T10:00:00",
+    status: "scheduled",
+    createdAt: "2026-06-26T08:30:00",
+  },
+  {
+    id: "sp-2",
+    hook: "5 ferramentas gratuitas que fazem o trabalho de uma equipe inteira",
+    angle: "Demonstração rápida de cada ferramenta com tela gravada, mostrando resultado real",
+    cta: "Comenta LISTA que eu te mando o link de todas",
+    caption: buildCaption(
+      "5 ferramentas gratuitas que fazem o trabalho de uma equipe inteira",
+      "Demonstração rápida de cada ferramenta com tela gravada, mostrando resultado real",
+      "Comenta LISTA que eu te mando o link de todas"
+    ),
+    platforms: ["instagram", "tiktok", "youtube"],
+    scheduledFor: "2026-06-27T14:00:00",
+    status: "scheduled",
+    createdAt: "2026-06-26T09:15:00",
+  },
+  {
+    id: "sp-3",
+    hook: "Todo mundo está errado sobre criar conteúdo em 2026",
+    angle: "Opinião contrária: menos posts, mais profundidade. Dados reais do meu perfil como prova",
+    cta: "Segue pra mais insights que ninguém está compartilhando",
+    caption: buildCaption(
+      "Todo mundo está errado sobre criar conteúdo em 2026",
+      "Opinião contrária: menos posts, mais profundidade. Dados reais do meu perfil como prova",
+      "Segue pra mais insights que ninguém está compartilhando"
+    ),
+    platforms: ["instagram", "linkedin"],
+    scheduledFor: "2026-06-28T09:00:00",
+    status: "draft",
+    createdAt: "2026-06-26T10:00:00",
+  },
+  {
+    id: "sp-4",
+    hook: "Eu faturei R$20k com um único reels — aqui está o roteiro",
+    angle: "Breakdown completo: hook, estrutura, CTA e o produto que vendi nos comentários",
+    cta: "Quer o template do roteiro? Comenta ROTEIRO",
+    caption: buildCaption(
+      "Eu faturei R$20k com um único reels — aqui está o roteiro",
+      "Breakdown completo: hook, estrutura, CTA e o produto que vendi nos comentários",
+      "Quer o template do roteiro? Comenta ROTEIRO"
+    ),
+    platforms: ["instagram", "tiktok", "youtube", "linkedin"],
+    scheduledFor: "2026-06-28T18:00:00",
+    status: "draft",
+    createdAt: "2026-06-26T11:30:00",
+  },
+  {
+    id: "sp-5",
+    hook: "Para de postar todo dia — faz isso no lugar",
+    angle: "Estratégia de batch content: gravar 1x por semana, postar com consistência via agendador",
+    cta: "Salva pra quando for gravar seu próximo batch",
+    caption: buildCaption(
+      "Para de postar todo dia — faz isso no lugar",
+      "Estratégia de batch content: gravar 1x por semana, postar com consistência via agendador",
+      "Salva pra quando for gravar seu próximo batch"
+    ),
+    platforms: ["instagram"],
+    scheduledFor: "2026-06-25T10:00:00",
+    status: "published",
+    createdAt: "2026-06-24T14:00:00",
+  },
+  {
+    id: "sp-6",
+    hook: "O algoritmo mudou — e ninguém te avisou",
+    angle: "Explicar as 3 mudanças recentes no algoritmo do IG e como adaptar a estratégia",
+    cta: "Segue e ativa o sininho pra não perder as próximas atualizações",
+    caption: buildCaption(
+      "O algoritmo mudou — e ninguém te avisou",
+      "Explicar as 3 mudanças recentes no algoritmo do IG e como adaptar a estratégia",
+      "Segue e ativa o sininho pra não perder as próximas atualizações"
+    ),
+    platforms: ["instagram", "tiktok"],
+    scheduledFor: "2026-06-24T16:00:00",
+    status: "published",
+    createdAt: "2026-06-23T09:00:00",
+  },
+  {
+    id: "sp-7",
+    hook: "Essa métrica vale mais que likes",
+    angle: "Explicar save rate e como otimizar conteúdo pra maximizar saves vs likes",
+    cta: "Comenta sua taxa de saves que eu te dou um feedback",
+    caption: buildCaption(
+      "Essa métrica vale mais que likes",
+      "Explicar save rate e como otimizar conteúdo pra maximizar saves vs likes",
+      "Comenta sua taxa de saves que eu te dou um feedback"
+    ),
+    platforms: ["instagram", "youtube"],
+    scheduledFor: "2026-06-23T11:00:00",
+    status: "failed",
+    createdAt: "2026-06-22T15:00:00",
+  },
+];
